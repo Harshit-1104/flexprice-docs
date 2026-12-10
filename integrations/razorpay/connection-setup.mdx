@@ -68,7 +68,7 @@ Configure these events in your Razorpay webhook endpoint:
 | `token.cancelled` | Autopay mandate cancellation |
 | `invoice.expired` | Expiration of the current mapped eNACH setup link |
 | `refund.processed` | Marks a back-to-source refund as succeeded once Razorpay confirms it |
-| `refund.failed` | Marks a back-to-source refund as failed so it can be retried into the wallet |
+| `refund.failed` | Marks a back-to-source refund as failed; Flexprice then credits the amount to the customer's prepaid wallet |
 | `refund.created` | Razorpay accepted the refund; Flexprice only logs it |
 
 <Note>
